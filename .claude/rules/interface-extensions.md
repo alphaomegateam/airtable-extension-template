@@ -343,8 +343,9 @@ function MyApp() {
     - @phosphor-icons/react: for icons
     - @dnd-kit/core: for drag & drop interactions
 - Make sure to install third-party libraries first (don't depend on that being done for you)
-- If a third-party library doesn't list React 19 as a peer dependency, use the `--legacy-peer-deps`
-  flag when installing npm packages.
+- If a third-party library doesn't list React 19 as a peer dependency, `pnpm add` still installs it
+  and only prints an unmet-peer warning (pnpm's `strictPeerDependencies` is off by default); no extra
+  flag is needed.
 - Read third-party library documentation thoroughly and carefully to understand best practices to
   make use of its functionality. Look up multiple examples to make sure you understand correct usage
   of all API methods and return types. DO NOT invent or create API methods in third-party libraries

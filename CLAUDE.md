@@ -38,17 +38,17 @@ This project uses the [Airtable Blocks CLI](https://www.npmjs.com/package/@airta
 ## Development Commands
 
 ```bash
-# Install dependencies
-npm install
+# Install dependencies (pnpm; version pinned in package.json "packageManager")
+pnpm install
 
 # Start local development server
 block run
 
 # Lint code
-npm run lint
+pnpm lint
 
 # Type checking
-npm run typecheck
+pnpm typecheck
 
 # Deploy to Airtable
 block release
@@ -57,8 +57,8 @@ block release
 ## Release Flow
 
 1. Commit your changes and push to the remote
-2. Run `npm run release:patch`, `npm run release:minor`, or `npm run release:major`
-3. The release script prompts for a message — pipe it in: `echo "your message" | npm run release:minor`
+2. Run `pnpm release:patch`, `pnpm release:minor`, or `pnpm release:major`
+3. The release script prompts for a message — pipe it in: `echo "your message" | pnpm release:minor`
 4. The script bumps the version, deploys to Airtable via `block release`, and tags the release
 
 ## Architecture Notes

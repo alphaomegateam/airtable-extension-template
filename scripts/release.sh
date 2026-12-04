@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 
 # Release script for Airtable Interface Extension
-# Combines: npm version bump, git tag, and block release
+# Combines: pnpm version bump, git tag, and block release
 #
-# Usage: npm run release:patch -- "release message"
-#        npm run release:minor -- "release message"
-#        npm run release:major -- "release message"
+# Usage: pnpm release:patch "release message"
+#        pnpm release:minor "release message"
+#        pnpm release:major "release message"
 #
 # If no message is provided, you will be prompted for one.
 #
@@ -14,7 +14,7 @@
 
 set -e
 
-# First argument is version type (passed by npm script)
+# First argument is version type (passed by the package.json script)
 VERSION_TYPE="${1:-patch}"
 shift 2>/dev/null || true
 
@@ -45,7 +45,7 @@ echo ""
 # Refuse to release from a dirty working tree.
 #
 # This step used to `git add -A` and commit everything, which swept unrelated
-# changes into the release commit — lockfile churn from a local `npm install`,
+# changes into the release commit — lockfile churn from a local `pnpm install`,
 # half-finished edits, stray scratch files. Releases are cut from a committed
 # state instead; see the Release Flow section of CLAUDE.md.
 echo "Checking working tree..."
@@ -68,7 +68,7 @@ echo "  Working tree clean."
 
 # Bump version (creates a new commit and tag)
 echo "Bumping version ($VERSION_TYPE)..."
-npm version "$VERSION_TYPE" -m "$MESSAGE"
+pnpm version "$VERSION_TYPE" -m "$MESSAGE"
 
 # Deploy to Airtable
 echo "Deploying to Airtable..."

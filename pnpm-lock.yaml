@@ -190,7 +190,7 @@ importers:
     dependencies:
       '@airtable/blocks':
         specifier: interface-alpha
-        version: 0.0.0-experimental-e7419444f-20251120(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 0.0.0-experimental-8575f0e0d-20260428(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@phosphor-icons/react':
         specifier: ^2.1.10
         version: 2.1.10(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
@@ -255,8 +255,8 @@ importers:
 
 packages:
 
-  '@airtable/blocks@0.0.0-experimental-e7419444f-20251120':
-    resolution: {integrity: sha512-U1QH5f55qM5yDNRcakBMeEYcRC56rQO+ZffLJomhXpdzBcuvYA9KGgRoCwQYMD32nYQK2+eALpHu9kSY72vNEA==}
+  '@airtable/blocks@0.0.0-experimental-8575f0e0d-20260428':
+    resolution: {integrity: sha512-zkCqH9XxlaT/7xY2/QJeFu+g4Cpz1dOvQxB7GHlcpT+oQ7gUTFniHOPvnJDU1S9emeOtgKQ+q4dVfkgClXaGSQ==}
     peerDependencies:
       react: ^19.0.0
       react-dom: ^19.0.0
@@ -1598,9 +1598,9 @@ packages:
     resolution: {integrity: sha512-ZX99e6tRweoUXqR+VBrslhda51Nh5MTQwou5tnUDgbtyM0dBgmhEDtWGP/xbKn6hqfPRHujUNwz5fy/wbbhnpw==}
     engines: {node: '>= 0.4'}
 
-  source-map-js@1.2.1:
-    resolution: {integrity: sha512-UXWMKhLOwVKb728IUtQPXxfYU+usdybtUrK/8uGE8CQMvrhOpwvzDBwj0QhSL7MQc7vIsISBG8VQ8+IDQxpfQA==}
-    engines: {node: '>=0.10.0'}
+  source-map-js@1.3.0:
+    resolution: {integrity: sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==}
+    engines: {node: '>=6.0.0'}
 
   source-map-support@0.5.21:
     resolution: {integrity: sha512-uBHU3L3czsIyYXKX88fdrGovxdSCoTGDRZ6SYXtSRxLZUzHg5P/66Ht6uoUlHu9EZod+inXhKo3qQgwXUT/y1w==}
@@ -1797,7 +1797,7 @@ packages:
 
 snapshots:
 
-  '@airtable/blocks@0.0.0-experimental-e7419444f-20251120(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@airtable/blocks@0.0.0-experimental-8575f0e0d-20260428(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
       react: 19.2.3
       react-dom: 19.2.3(react@19.2.3)
@@ -3122,7 +3122,7 @@ snapshots:
     dependencies:
       nanoid: 3.3.11
       picocolors: 1.1.1
-      source-map-js: 1.2.1
+      source-map-js: 1.3.0
 
   prelude-ls@1.2.1: {}
 
@@ -3281,7 +3281,7 @@ snapshots:
       side-channel-map: 1.0.1
       side-channel-weakmap: 1.0.2
 
-  source-map-js@1.2.1: {}
+  source-map-js@1.3.0: {}
 
   source-map-support@0.5.21:
     dependencies:

@@ -190,7 +190,7 @@ importers:
     dependencies:
       '@airtable/blocks':
         specifier: interface-alpha
-        version: 0.0.0-experimental-e7419444f-20251120(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 0.0.0-experimental-8575f0e0d-20260428(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@phosphor-icons/react':
         specifier: ^2.1.10
         version: 2.1.10(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
@@ -255,8 +255,8 @@ importers:
 
 packages:
 
-  '@airtable/blocks@0.0.0-experimental-e7419444f-20251120':
-    resolution: {integrity: sha512-U1QH5f55qM5yDNRcakBMeEYcRC56rQO+ZffLJomhXpdzBcuvYA9KGgRoCwQYMD32nYQK2+eALpHu9kSY72vNEA==}
+  '@airtable/blocks@0.0.0-experimental-8575f0e0d-20260428':
+    resolution: {integrity: sha512-zkCqH9XxlaT/7xY2/QJeFu+g4Cpz1dOvQxB7GHlcpT+oQ7gUTFniHOPvnJDU1S9emeOtgKQ+q4dVfkgClXaGSQ==}
     peerDependencies:
       react: ^19.0.0
       react-dom: ^19.0.0
@@ -660,8 +660,8 @@ packages:
       typescript:
         optional: true
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   css-loader@6.11.0:
@@ -1797,7 +1797,7 @@ packages:
 
 snapshots:
 
-  '@airtable/blocks@0.0.0-experimental-e7419444f-20251120(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@airtable/blocks@0.0.0-experimental-8575f0e0d-20260428(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
       react: 19.2.3
       react-dom: 19.2.3(react@19.2.3)
@@ -2286,7 +2286,7 @@ snapshots:
     optionalDependencies:
       typescript: 5.9.3
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -2532,7 +2532,7 @@ snapshots:
       '@types/estree': 1.0.8
       ajv: 6.12.6
       chalk: 4.1.2
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       debug: 4.4.3(supports-color@8.1.1)
       escape-string-regexp: 4.0.0
       eslint-scope: 8.4.0
